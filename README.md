@@ -1,6 +1,6 @@
 # Samův svět kolem nás (SK: Samov svet okolo nás)
 
-Lokální alfa kostra **0.1.0** — jen lokálně, žádný push/deploy/publikování.
+Alfa kostra **0.1.0** schválená Jiřím 18. 12. 2026, zdroj v tomto repu; žádný deploy ani publikování.
 Příroda, zvířata, roční období, počasí a třídění pro děti 2–8 let
 (nejmenší s dospělým). Návrh: `../projekty-se-samem-navrhy/02-SAMUV-SVET-KOLEM-NAS.md`
 a společné základy `00-SPOLECNE-ZAKLADY.md`.
