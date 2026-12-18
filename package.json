@@ -1,0 +1,1 @@
+{"description":"Samův svět kolem nás — lokální alfa kostra (příroda, zvířata, roční období, třídění), CZ+SK.","name":"samuv-svet-kolem-nas","private":true,"scripts":{"test":"node --test testy/*.test.mjs"},"type":"module","version":"0.1.0"}
